@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://the9.pro">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="lockup-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="lockup-light.svg">
-      <img alt="the9pro" src="lockup-light.svg" width="312">
+      <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="wordmark-light.svg">
+      <img alt="the9pro" src="wordmark-light.svg" width="260">
     </picture>
   </a>
 </p>
